@@ -1,0 +1,33 @@
+.DS_Store
+
+# Secrets and local environment
+.env
+.env.*
+**/.env
+**/.env.*
+**/private_config.json
+**/config.json
+**/config-private.json
+**/config-private*.json
+
+# Runtime data and state
+**/*.sqlite
+**/*.sqlite-*
+**/*.db
+**/data/
+**/logs/
+**/backtest_results/
+**/hyperopt_results/
+**/*.fthypt
+**/*.pkl
+**/hyperopt.lock
+
+# Separate upstream checkouts; keep their repositories independent
+/nfi-bot/
+/reinforced-bot/
+
+# Python/editor artifacts
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
