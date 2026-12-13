@@ -72,7 +72,7 @@
     "enable_openapi": false,
     "jwt_secret_key": "REPLACE_WITH_RANDOM_SECRET_AT_LEAST_32_CHARS",
     "ws_token": "REPLACE_WITH_RANDOM_WEBSOCKET_TOKEN",
-    "CORS_origins": [*],
+    "CORS_origins": ["*"],
     "username": "eterke",
     "password": "PetikePetike9911_"
   },
